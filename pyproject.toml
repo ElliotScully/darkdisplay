@@ -18,5 +18,5 @@ classifiers = [
 ]
 
 [project.urls]
-"Homepage" = "https://github.com/DarkEden-coding/darkdisplay"
-"Bug Tracker" = "https://github.com/DarkEden-coding/darkdisplay/issues"
+"Homepage" = "https://github.com/ElliotScully/darkdisplay"
+"Bug Tracker" = "https://github.com/ElliotScully/darkdisplay/issues"
